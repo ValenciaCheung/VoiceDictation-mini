@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>VoiceDictation</string>
+    <key>CFBundleDisplayName</key>
+    <string>VoiceDictation</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.voicedictation.app</string>
+    <key>CFBundleExecutable</key>
+    <string>VoiceDictation</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>13.0</string>
+
+    <!-- Background / menu-bar app: no Dock icon, no main window -->
+    <key>LSUIElement</key>
+    <true/>
+
+    <!-- Required for SwiftPM builds since there is no storyboard -->
+    <key>NSPrincipalClass</key>
+    <string>NSApplication</string>
+
+    <!-- Shown in the system microphone permission dialog -->
+    <key>NSMicrophoneUsageDescription</key>
+    <string>VoiceDictation needs the microphone to transcribe your speech on-device.</string>
+
+    <!-- Allow plain-HTTP connections to localhost (Ollama on port 11434)
+         without tripping App Transport Security -->
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsLocalNetworking</key>
+        <true/>
+    </dict>
+</dict>
+</plist>

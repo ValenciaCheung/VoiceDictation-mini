@@ -1,0 +1,13 @@
+# SwiftPM build output
+.build/
+.swiftpm/
+
+# Built / distributable artifacts
+*.app/
+*.dmg
+
+# Generated audio / scratch
+*.aiff
+
+# macOS
+.DS_Store
